@@ -1,0 +1,4 @@
+pygame
+rembg
+pillow
+onnxruntime
